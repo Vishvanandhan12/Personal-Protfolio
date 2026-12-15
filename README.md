@@ -47,3 +47,23 @@ Vishvanandhan G
 GitHub: https://github.com/Vishvanandhan12
 
 LinkedIn: https://linkedin.com/in/vishvanandhan-g-4731162a3
+
+## Structure
+Task-Portfolio/
+│
+├── assets/
+│   ├── icons/
+│   └── images/
+├── css/
+│   ├── responsive.css
+│   └── style.css
+├── js/
+│   ├── scripts.js
+│   └── validation.js
+├── index.html
+├── about.html
+├── education.html
+├── skills.html
+├── projects.html
+├── contact.html
+└── README.md
