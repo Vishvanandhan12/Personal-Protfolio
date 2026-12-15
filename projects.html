@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Vishvanandhan G</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .page-container{max-width:1100px;margin:auto;padding:75px 30px;}
+        .page-heading{text-align:center;margin-bottom:45px;}
+        .page-heading h1{font-size:40px;color:#172554;margin:10px;}
+        .page-heading h1 span{color:#2563eb;}
+        .projects-list{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
+        .project-item{background:white;border:1px solid #e2e8f0;border-radius:15px;padding:30px;transition:.3s;}
+        .project-item:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(37,99,235,.08);}
+        .project-item .number{color:#2563eb;font-weight:bold;font-size:14px;}
+        .project-item h2{font-size:21px;color:#172554;margin:15px 0;}
+        .project-item p{color:#64748b;font-size:14px;line-height:1.8;margin-bottom:15px;}
+        .project-item h3{font-size:14px;color:#172554;margin-bottom:10px;}
+        .tech-tags{display:flex;flex-wrap:wrap;gap:8px;}
+        .tech-tags span{background:#eff6ff;color:#1d4ed8;padding:7px 10px;border-radius:20px;font-size:11px;font-weight:600;}
+        @media(max-width:700px){.projects-list{grid-template-columns:1fr;}.page-heading h1{font-size:32px;}}
+    </style>
+</head>
+<body>
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Vishva<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="section-label">MY WORK</p>
+        <h1>My <span>Projects</span></h1>
+        <p>Applications and solutions developed through my learning journey.</p>
+    </section>
+
+    <section class="projects-list">
+
+        <article class="project-item">
+            <span class="number">PROJECT 01</span>
+            <h2>RAG-Based PDF Chatbot</h2>
+            <p>
+                Developed an AI-powered PDF research assistant that
+                allows users to ask questions about PDF documents
+                and receive answers based on retrieved document content.
+            </p>
+            <h3>Key Features</h3>
+            <p>
+                PDF parsing, text splitting, retrieval and AI-powered
+                answer generation through a Flask REST API.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span><span>Flask</span>
+                <span>MongoDB</span><span>Gemini AI</span>
+                <span>PyPDF2</span><span>REST API</span>
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+        </article>
+
+        <article class="project-item">
+            <span class="number">PROJECT 02</span>
+            <h2>Skill Match AI</h2>
+            <p>
+                Built an AI-powered resume analyzer with resume parsing,
+                ATS scoring, skill extraction and job recommendation
+                capabilities.
+            </p>
+            <h3>Key Features</h3>
+            <p>
+                REST API endpoints, MongoDB integration, JSON data
+                transmission and API testing using Postman.
+                Achieved 85% accuracy in skill extraction, as stated
+                in the project resume.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span><span>Flask</span>
+                <span>MongoDB</span><span>REST API</span>
+                <span>JSON</span><span>Postman</span>
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+        </article>
+
+        <article class="project-item">
+            <span class="number">PROJECT 03</span>
+            <h2>Expense Tracker</h2>
+            <p>
+                Developed a full-stack financial application for
+                managing transactions, validating data and viewing
+                expense analytics.
+            </p>
+            <h3>Key Features</h3>
+            <p>
+                REST API, JWT authentication, SQL joins, indexing
+                and a dashboard connected to a MySQL backend.
+            </p>
+            <div class="tech-tags">
+                <span>Python</span><span>Flask</span>
+                <span>MySQL</span><span>REST API</span>
+                <span>JWT</span><span>HTML</span>
+                <span>CSS</span><span>JavaScript</span>
+            </div>
+        </article>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Vishvanandhan G. All Rights Reserved.</p>
+    <a href="contact.html">Let's Connect →</a>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

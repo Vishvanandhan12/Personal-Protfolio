@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Vishvanandhan G</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .page-container {max-width:1100px;margin:auto;padding:75px 30px;}
+        .page-heading {text-align:center;margin-bottom:45px;}
+        .page-heading h1 {font-size:40px;color:#172554;margin:10px;}
+        .page-heading h1 span {color:#2563eb;}
+        .skill-category {background:white;padding:28px;border:1px solid #e2e8f0;border-radius:14px;margin-bottom:25px;}
+        .skill-category h2 {color:#172554;font-size:21px;margin-bottom:20px;}
+        .skill-list {display:grid;grid-template-columns:repeat(3,1fr);gap:15px;}
+        .skill-box {background:#f8fafc;padding:18px;border-radius:9px;border:1px solid #e2e8f0;}
+        .skill-box h3 {font-size:15px;color:#1e40af;}
+        .skill-box p {font-size:13px;color:#64748b;margin-top:5px;}
+        @media(max-width:650px){.skill-list{grid-template-columns:repeat(2,1fr);}.page-heading h1{font-size:32px;}}
+    </style>
+</head>
+<body>
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Vishva<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html" class="active">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <p class="section-label">MY TECHNICAL EXPERTISE</p>
+        <h1>Technical <span>Skills</span></h1>
+        <p>Technologies and tools I have worked with.</p>
+    </section>
+
+    <section class="skill-category">
+        <h2>Programming Languages</h2>
+        <div class="skill-list">
+            <div class="skill-box"><h3>Python</h3><p>Programming fundamentals</p></div>
+            <div class="skill-box"><h3>Java</h3><p>Object-oriented programming</p></div>
+            <div class="skill-box"><h3>C++</h3><p>Programming fundamentals</p></div>
+        </div>
+    </section>
+
+    <section class="skill-category">
+        <h2>Web Technologies</h2>
+        <div class="skill-list">
+            <div class="skill-box"><h3>HTML5</h3><p>Web page structure</p></div>
+            <div class="skill-box"><h3>CSS3</h3><p>Styling and layouts</p></div>
+            <div class="skill-box"><h3>JavaScript</h3><p>Web interactivity</p></div>
+        </div>
+    </section>
+
+    <section class="skill-category">
+        <h2>Frameworks and Databases</h2>
+        <div class="skill-list">
+            <div class="skill-box"><h3>Flask</h3><p>Python web framework</p></div>
+            <div class="skill-box"><h3>MySQL</h3><p>SQL and database queries</p></div>
+            <div class="skill-box"><h3>MongoDB</h3><p>NoSQL database</p></div>
+        </div>
+    </section>
+
+    <section class="skill-category">
+        <h2>Tools and Technologies</h2>
+        <div class="skill-list">
+            <div class="skill-box"><h3>Git & GitHub</h3><p>Version control</p></div>
+            <div class="skill-box"><h3>Postman</h3><p>API testing</p></div>
+            <div class="skill-box"><h3>REST APIs</h3><p>API development</p></div>
+            <div class="skill-box"><h3>JSON</h3><p>Data transmission</p></div>
+            <div class="skill-box"><h3>JWT</h3><p>Authentication technology</p></div>
+            <div class="skill-box"><h3>Google Gemini AI</h3><p>AI integration</p></div>
+        </div>
+    </section>
+
+    <section class="skill-category">
+        <h2>Technical Foundations</h2>
+        <div class="skill-list">
+            <div class="skill-box"><h3>Debugging</h3><p>Error investigation</p></div>
+            <div class="skill-box"><h3>Database Fundamentals</h3><p>Database operations</p></div>
+            <div class="skill-box"><h3>Application Troubleshooting</h3><p>Technical problem solving</p></div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Vishvanandhan G. All Rights Reserved.</p>
+    <a href="contact.html">Let's Connect →</a>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
